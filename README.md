@@ -21,6 +21,9 @@ A curated list of 1000+ AI/ML tools, libraries, and resources.
 - [Weights & Biases](https://github.com/wandb/wandb) - ML experiment tracking
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - Unified framework for LLM evaluation
 
+### 🧪 Application QA
+- [Agent QA](https://github.com/vostride/agent-qa) - FSL-1.1-ALv2 source-available harness for natural-language web and mobile tests, run memory, UI-change adaptation, and regression detection
+
 ### 🔧 Utilities
 - [Unsloth](https://github.com/unslothai/unsloth) - 2-5x faster LLM fine-tuning
 - [GGUF](https://github.com/ggerganov/llama.cpp) - Efficient CPU/GPU inference
