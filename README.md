@@ -15,6 +15,7 @@ A curated list of 1000+ AI/ML tools, libraries, and resources.
 - [LangChain](https://github.com/langchain-ai/langchain) - Build LLM-powered apps
 - [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework
 - [CrewAI](https://github.com/joaomdmoura/crewai) - Framework for orchestrating AI agents
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 
 ### 📊 Training & Evaluation
 - [Prime Intellect](https://github.com/PrimeIntellect-ai/verifiers) - Environments for LLM RL training
