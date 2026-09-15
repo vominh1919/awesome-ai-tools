@@ -25,6 +25,7 @@ A curated list of 1000+ AI/ML tools, libraries, and resources.
 - [Unsloth](https://github.com/unslothai/unsloth) - 2-5x faster LLM fine-tuning
 - [GGUF](https://github.com/ggerganov/llama.cpp) - Efficient CPU/GPU inference
 - [Guidance](https://github.com/guidance-ai/guidance) - Structured generation
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
 
 ## Contributing
 
