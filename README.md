@@ -21,6 +21,8 @@ A curated list of 1000+ AI/ML tools, libraries, and resources.
 - [Weights & Biases](https://github.com/wandb/wandb) - ML experiment tracking
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) - Unified framework for LLM evaluation
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Scripted tutoring-agent behavior checks for confirmation, restricted actions and source quotes; mock runs need no API key.
 ### 🔧 Utilities
 - [Unsloth](https://github.com/unslothai/unsloth) - 2-5x faster LLM fine-tuning
 - [GGUF](https://github.com/ggerganov/llama.cpp) - Efficient CPU/GPU inference
