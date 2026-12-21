@@ -15,6 +15,7 @@ A curated list of 1000+ AI/ML tools, libraries, and resources.
 - [LangChain](https://github.com/langchain-ai/langchain) - Build LLM-powered apps
 - [AutoGen](https://github.com/microsoft/autogen) - Multi-agent conversation framework
 - [CrewAI](https://github.com/joaomdmoura/crewai) - Framework for orchestrating AI agents
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### 📊 Training & Evaluation
 - [Prime Intellect](https://github.com/PrimeIntellect-ai/verifiers) - Environments for LLM RL training
