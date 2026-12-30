@@ -26,6 +26,9 @@ A curated list of 1000+ AI/ML tools, libraries, and resources.
 - [GGUF](https://github.com/ggerganov/llama.cpp) - Efficient CPU/GPU inference
 - [Guidance](https://github.com/guidance-ai/guidance) - Structured generation
 
+### 🎬 Image-to-Video
+- [LobbyClip](https://www.lobbyclip.com/) - Browser-based AI tool for turning two photos into short hotel-lobby-style videos; free photo-layout preview and paid video generation.
+
 ## Contributing
 
 Feel free to submit PRs to add more tools!
